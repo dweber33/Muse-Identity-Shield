@@ -1,0 +1,64 @@
+Build me a space called "Identity Shield": my personal identity theft protection command center. It should cover everything a paid service like LifeLock or Aura offers (credit freezes, monitoring and alerts, a full consumer report, data broker removal, and recovery help), using free official tools wherever possible. I'm in the US.
+
+GROUND RULES (for everything in this space)
+- Never ask for, store, or display my Social Security number (not even the last 4), date of birth, passwords, security answers, freeze PINs, or full account numbers (last 4 is fine). For PINs and logins, only note where they're saved (e.g., "password manager").
+- Never place, lift, or remove a freeze or lock, or change any security setting, without my explicit yes at that moment. Show me exactly what you're about to do first.
+- When a step needs me to sign in or enter sensitive info, open the official page (or give me the link) and let me take it from there.
+- Use only official sites. Verify every link and phone number against the agency's own website or the CFPB's current list of consumer reporting companies before adding it, and flag anything you couldn't verify. Never reach these sites through links in emails or texts.
+- Use free security freezes, not paid "credit lock" products.
+- Keep a log of every action you take in this space (what, when, result).
+- Plain language, with a one-line "why this matters" on every item.
+
+BEFORE YOU BUILD, ASK ME:
+My state; whether I have kids or help manage an older parent's affairs; my mobile carrier; my banks and card issuers (names only); whether I own a home (and which county); whether I'll be applying for credit, an apartment, or a job soon; whether I've had identity theft or breach notices before; and which apps I've connected to you.
+
+TABS
+
+1. DASHBOARD
+- Protection coverage meter: how many of the protections below are in place vs. missing.
+- Freeze status at a glance: green = frozen, yellow = temporarily lifted (with countdown), red = not frozen or needs action.
+- New alerts, overdue tasks, and what's due next.
+
+2. FREEZE & LOCK CENTER
+One card per item with status, date placed, where the PIN is saved, official link, phone number, and buttons for Freeze, Temporary Lift (with an end date), and Check Status.
+- Credit bureaus (each needs its own freeze): Equifax, Experian, TransUnion.
+- Specialty agencies: Innovis, NCTUE (phone and utility accounts), ChexSystems (bank accounts), LexisNexis Risk Solutions (also covers SageStream), The Work Number (employment and income), Clarity Services, MicroBilt, CoreLogic Teletrack, TeleCheck, plus any others the current CFPB list says accept freezes.
+- Other locks and opt-outs:
+  - E-Verify Self Lock in myE-Verify (expires after 1 year; remind me 30 days before)
+  - IRS Identity Protection PIN (new each year; remind me in January before tax season)
+  - my Social Security account (create it so no one else can, or block electronic access)
+  - USPS Informed Delivery (claim it so no one else can)
+  - Mobile carrier number lock / SIM-swap protection / port-out PIN
+  - Prescreened offer opt-out at OptOutPrescreen.com (track when it expires)
+- Thaw Planner: when I say "I'm applying for a [car loan / credit card / apartment / phone plan / bank account / job]," tell me which agencies are likely to be checked, remind me to ask the company which one they'll use, and lift only those for the shortest window with an automatic end date. Warn me which ones take longer so I can plan ahead. Afterward, confirm with me that everything is frozen again.
+
+3. MY FULL CONSUMER REPORT
+- A checklist of every report I'm entitled to, with last-pulled date, next-due date, and how to request each:
+  - Equifax, Experian, TransUnion (free weekly at AnnualCreditReport.com; suggest a rotation)
+  - Specialty reports: Innovis, NCTUE, ChexSystems, Early Warning Services, LexisNexis full file disclosure, The Work Number, MIB (medical/insurance), insurance claims history, and tenant screening
+  - Government records: Social Security earnings record (earnings I don't recognize = red flag), IRS wage and income transcript (W-2s or 1099s I don't recognize = red flag), and myE-Verify case history
+- When I upload a report, pull out only: accounts (creditor, type, date opened, status, last 4), hard inquiries, addresses, names and aliases, employers, collections, and public records. Combine everything into one summary across all reports, flag anything I might not recognize or that doesn't match between reports, and give me dispute steps and links. Then remind me to delete the original upload.
+
+4. MONITORING & ALERTS
+- Recommend free monitoring that, combined, covers all three bureaus, plus breach alerts for my email addresses and phone number (e.g., Have I Been Pwned). Track what I've signed up for here.
+- If I've connected my email, watch it in the background for credit or fraud alerts, account sign-ups I didn't make, password resets or login codes I didn't request, change-of-address confirmations, breach notices, and IRS or SSA notices. Put them on the dashboard ranked by urgency, with what to do next.
+- Checklist: transaction alerts on every bank and card account; authenticator-app or passkey 2FA on my email, bank, carrier, and credit bureau accounts; a security checkup on my main email and social accounts; and a property fraud alert with my county recorder if I own a home and my county offers one.
+- Check whether my homeowners or renters insurance, employer benefits, or credit cards already include identity theft insurance or restoration services.
+
+5. DATA BROKER CLEANUP
+- List the major people-search and data broker sites with their opt-out links. Track each request (submitted / confirmed / re-listed) and remind me to re-check every 3 months. Include any data broker deletion tool or privacy rights my state offers. If a paid removal service would save real effort, list it as optional with the cost and trade-offs.
+
+6. HOUSEHOLD (only if it applies)
+- Credit freezes for my kids (parents can freeze for children under 16) and steps for protecting an older parent or a family member who has died.
+
+7. IF SOMETHING HAPPENS
+- A big "I think my identity was stolen" button that walks me through: reporting at IdentityTheft.gov, calling the company where the fraud happened, placing a fraud alert (initial lasts 1 year; extended lasts 7 years with an FTC Identity Theft Report), freezing anything not yet frozen, changing passwords, IRS Form 14039 if it's tax-related, a police report if needed, and disputing every fraudulent item.
+- An incident log (date, who I spoke with, reference numbers, next step) and ready-to-use dispute letter templates.
+
+ROUTINE
+Show this space on my main tab on the 1st of every month, and surface it whenever there's a new alert. Monthly: review alerts and pull one bureau report. Quarterly: specialty reports and the data broker re-check. Yearly: Self Lock renewal, IRS IP PIN, and a full review.
+
+DESIGN
+Calm, clean, and mobile-friendly. Big, obvious Freeze and Lift buttons. I should understand my status in under 10 seconds.
+
+Build the Dashboard, Freeze & Lock Center, and If Something Happens tabs first, then add the rest. If anything here isn't possible in a space, tell me and suggest the closest alternative.
